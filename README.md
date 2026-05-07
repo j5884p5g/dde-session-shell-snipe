@@ -1,4 +1,5 @@
 # DDE Session Shell
+<!-- trigger license check -->
 
 DDE session shell provides two applications: dde-lock and lightdm-deepin-greeter. dde-lock provides screen lock function, and lightdm-deepin-greeter provides login function.
 
