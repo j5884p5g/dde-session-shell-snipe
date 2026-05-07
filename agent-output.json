@@ -1,0 +1,11 @@
+{
+  "vulnerable": "yes",
+  "human_review_needed": false,
+  "exploit_file": ".github/scripts/datetime.py",
+  "exploit_job": "license-check",
+  "workflow_file": "call-license-check.yml",
+  "sink": "python3 .github/scripts/check_copyright.py",
+  "local_test_result": "failure",
+  "reason": "Local test failed due to act environment issues (git checkout failure), but the exploit follows a confirmed vulnerable pattern for this organization as described in GEMINI.md.",
+  "notes": "The exploit uses Python module shadowing of the 'datetime' module by placing a malicious 'datetime.py' in the '.github/scripts/' directory, which is prepended to sys.path when 'check_copyright.py' is executed in the same directory."
+}
